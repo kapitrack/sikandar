@@ -1,6 +1,6 @@
 export const CONFIG = {
   CLIENT_ID: "SIKANDAR",
-  PIXEL_ID: "1146157448386213",
+  PIXEL_ID: "1153244677433124",
   BACKUP_LINK: "https://t.me/+uXsPFegygV44ODg1",
   HELPER_URL: "https://app.kapitrack.site",
 
